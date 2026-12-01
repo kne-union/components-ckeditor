@@ -56,3 +56,11 @@
       run: npm i -g cnpm && cnpm sync packageName
     ```
 
+<!--START_SECTION:DOC_MD-->
+
+| 组件 | 简介 |
+|------|------|
+| [ComponentBox](docs/ComponentBox.md) | 添加一个html组件到富文本编辑器 |
+| [Editor](docs/Editor.md) | 富文本编辑器ckeditor的封装 |
+
+<!--END_SECTION:DOC_MD-->

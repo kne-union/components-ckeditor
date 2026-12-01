@@ -1,6 +1,6 @@
 const {CracoRemoteComponentsPlugin} = require("@kne/modules-dev");
 const aliasConfig = require("./webstorm.webpack.config");
-const {getLoader, addBeforeLoader} = require("@craco/craco");
+const {getLoader, addBeforeLoader} = require("@kne/craco");
 
 process.env.CI = false;
 
@@ -22,6 +22,7 @@ module.exports = {
             return webpackConfig;
         }
     }, plugins: [{
-        plugin: CracoRemoteComponentsPlugin
+        plugin: CracoRemoteComponentsPlugin,
+        options: {reactCompiler: true}
     }]
 };

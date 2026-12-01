@@ -10,7 +10,7 @@ const componentsCoreRemote = {
     remote: "components-core",
     url: "https://registry.npmmirror.com",
     tpl: "{{url}}/@kne-components%2f{{remote}}/{{version}}/files/build",
-    defaultVersion: '0.3.3',
+    defaultVersion: '0.7.13',
 };
 
 remoteLoaderPreset({
@@ -21,7 +21,7 @@ remoteLoaderPreset({
             remote: "components-iconfont",
             url: "https://registry.npmmirror.com",
             tpl: "{{url}}/@kne-components%2f{{remote}}/{{version}}/files/build",
-            defaultVersion: '0.1.3',
+            defaultVersion: '0.3.2',
         },
         'components-ckeditor': process.env.NODE_ENV === 'development' ? {
             remote: 'components-ckeditor', url: '/', tpl: '{{url}}'
