@@ -19,7 +19,8 @@
     "eject": "react-scripts eject",
     "init": "npm i --legacy-peer-deps",
     "create": "modules-dev-create",
-    "lint-staged": "lint-staged"
+    "lint-staged": "lint-staged",
+    "build:docs": "cross-env COMPONENTS_NAME=components-ckeditor MODULES_DEV_PUBLIC_URL=/components-ckeditor craco build"
   },
   "eslintConfig": {
     "extends": [
